@@ -1,0 +1,6 @@
+{
+  "name": "Attendly",
+  "description": "Mobile-first college attendance tracker, bunk calculator, duty leave manager, and timetable sync PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
